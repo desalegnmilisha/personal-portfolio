@@ -1,0 +1,253 @@
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at 85% 10%, rgba(0, 229, 255, 0.1), transparent 28rem),
+        #0b1220;
+    color: #e5edf7;
+}
+
+.project-page {
+    width: min(100% - 32px, 960px);
+    margin: 48px auto;
+}
+
+.project-page-header {
+    margin-bottom: 24px;
+}
+
+.project-page-header a {
+    color: #67e8f9;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.project-page-header h1 {
+    margin: 16px 0 8px;
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    letter-spacing: -0.04em;
+}
+
+.project-page-header p {
+    color: #9aa9bd;
+    line-height: 1.6;
+}
+
+.project-form {
+    padding: clamp(20px, 4vw, 36px);
+    border: 1px solid #263449;
+    border-radius: 20px;
+    background: rgba(18, 29, 47, 0.94);
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.28);
+}
+
+.project-form-section + .project-form-section {
+    margin-top: 32px;
+    padding-top: 28px;
+    border-top: 1px solid #263449;
+}
+
+.project-form-section h2 {
+    margin-bottom: 6px;
+    font-size: 1.15rem;
+}
+
+.section-description,
+.field-help {
+    color: #9aa9bd;
+    font-size: 0.88rem;
+    line-height: 1.5;
+}
+
+.section-description {
+    margin-bottom: 20px;
+}
+
+.project-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.form-field {
+    min-width: 0;
+}
+
+.form-field--full {
+    grid-column: 1 / -1;
+}
+
+.form-field label {
+    display: block;
+    margin-bottom: 8px;
+    color: #dce7f5;
+    font-size: 0.92rem;
+    font-weight: 600;
+}
+
+.required-mark {
+    color: #67e8f9;
+}
+
+.form-field input,
+.form-field textarea {
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 14px;
+    border: 1px solid #34445c;
+    border-radius: 10px;
+    outline: none;
+    background: #0b1423;
+    color: #f1f5f9;
+    font: inherit;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-field textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+    border-color: #22d3ee;
+    box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.14);
+}
+
+.form-field input[type="file"] {
+    min-height: auto;
+    padding: 10px;
+}
+
+.field-help {
+    display: block;
+    margin-top: 7px;
+}
+
+.image-preview {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 16px;
+    padding: 12px;
+    border: 1px solid #34445c;
+    border-radius: 12px;
+    background: #0b1423;
+}
+
+.image-preview[hidden] {
+    display: none;
+}
+
+.image-preview img {
+    display: block;
+    width: 144px;
+    height: 96px;
+    border-radius: 8px;
+    object-fit: cover;
+    background: #172338;
+}
+
+.image-preview p {
+    color: #cbd5e1;
+    font-size: 0.9rem;
+}
+
+.form-message {
+    margin-bottom: 20px;
+    padding: 13px 15px;
+    border: 1px solid;
+    border-radius: 10px;
+    line-height: 1.5;
+}
+
+.form-message--error {
+    border-color: rgba(248, 113, 113, 0.45);
+    background: rgba(127, 29, 29, 0.2);
+    color: #fecaca;
+}
+
+.form-message ul {
+    margin: 8px 0 0;
+    padding-left: 20px;
+}
+
+.form-message li + li {
+    margin-top: 4px;
+}
+
+.form-message--success {
+    border-color: rgba(74, 222, 128, 0.4);
+    background: rgba(20, 83, 45, 0.24);
+    color: #bbf7d0;
+}
+
+.form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.form-button {
+    min-height: 46px;
+    padding: 11px 20px;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+}
+
+.form-button:hover {
+    transform: translateY(-1px);
+}
+
+.form-button:focus-visible {
+    outline: 3px solid rgba(103, 232, 249, 0.65);
+    outline-offset: 3px;
+}
+
+.form-button--primary {
+    background: #22d3ee;
+    color: #08202b;
+}
+
+.form-button--primary:hover {
+    background: #67e8f9;
+}
+
+.form-button--secondary {
+    border-color: #42526a;
+    background: transparent;
+    color: #dce7f5;
+}
+
+.form-button--secondary:hover {
+    border-color: #7b8ca5;
+    background: #1a2a40;
+}
+
+@media (max-width: 640px) {
+    .project-page {
+        width: min(100% - 24px, 960px);
+        margin: 24px auto;
+    }
+
+    .project-form-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .form-field--full {
+        grid-column: auto;
+    }
+
+    .form-actions {
+        flex-direction: column;
+    }
+
+    .form-button {
+        width: 100%;
+    }
+}
